@@ -19,9 +19,9 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: d46d6ad64726b6a4fb07e10c081b08e7336f151a
+source-git-commit: 2c26dd06e5aad24308b3220ab2e276fbe8773730
 workflow-type: tm+mt
-source-wordcount: '1238'
+source-wordcount: '1440'
 ht-degree: 0%
 ---
 
@@ -30,7 +30,7 @@ ht-degree: 0%
 _內容Personalization_&#x200B;技能可將電子郵件轉換為以人物為基礎、以資料為訊息的變體，因此您不必為每個對象建立個別的電子郵件。 此技能不是在活動後傳送訊息，而是將您的對象解析為[衍生角色](../audiences/personas.md)同類群組、顯示深入分析，並產生個人化變體。 每個變體都會儲存為單一電子郵件中的條件式內容，因此每個人在歷程傳送時都會自動收到符合其角色的版本。
 
 * **技能** - `content-personalization`
-* **引動過程** — 從[聊天介面](./chat-interface.md)，描述新電子郵件的目標對象，或從程式樹狀目錄[&#128279;](../marketing/email-channel.md#personalize-analyze)的草稿電子郵件的&#x200B;_更多_&#x200B;功能表中選取&#x200B;**[!UICONTROL 個人化電子郵件]**&#x200B;或&#x200B;**[!UICONTROL 分析電子郵件]**
+* **引動過程** — 從[聊天介面](./chat-interface.md)，描述新電子郵件的目標對象，或從程式樹狀目錄](../marketing/email-channel.md#personalize-analyze)的草稿[電子郵件的&#x200B;_更多_&#x200B;功能表中選取&#x200B;**[!UICONTROL 個人化電子郵件]**&#x200B;或&#x200B;**[!UICONTROL 分析電子郵件]**
 * **從**&#x200B;讀取/寫入 — [!DNL Marketo Optimizer]
 
 ## 重要概念 {#key-concepts}
@@ -63,7 +63,7 @@ _內容Personalization_&#x200B;技能可將電子郵件轉換為以人物為基�
 
    上傳內容簡介，或以自然語言描述您想要的內容。
 
-1. **從您的[範本](../content/templates.md)資料庫中選取範本**。
+1. 從您的[範本](../content/templates.md)資料庫&#x200B;**Select範本**。
 
 1. **檢閱草稿。**
 
@@ -83,7 +83,7 @@ _內容Personalization_&#x200B;技能可將電子郵件轉換為以人物為基�
 
    然後[!DNL Coworker]會擷取每個已解析角色同類群組的深入分析。
 
-1. **選取要個人化的區段**，例如主旨列或內文區段，並檢閱產生的變體。
+1. **Select要個人化的區段**，例如主旨列或內文區段，並檢閱產生的變體。
 
    如果變體不適合，則重新產生變體。 角色同類群組數量未固定。 這取決於您的目標群組和資料。
 
@@ -111,7 +111,7 @@ _分析_&#x200B;工具僅適用於草稿電子郵件。 電子郵件發佈後即
 
 1. [!DNL Coworker]詢問後續要做什麼，包括&#x200B;**[!UICONTROL 檢視逐節稽核]**&#x200B;和&#x200B;**[!UICONTROL 個人化此電子郵件]**。
 
-1. 選取&#x200B;**[!UICONTROL 檢視逐節稽核]**&#x200B;以開啟&#x200B;**_電子郵件分析_**&#x200B;檢視，其中包含角色選擇器以及每個節的特定建議。
+1. Select **[!UICONTROL 檢視逐節稽核]**&#x200B;以開啟&#x200B;**_電子郵件分析_**&#x200B;檢視，其中包含角色選擇器以及每個節的特定建議。
 
    每個區段顯示建議多少變更，而每個角色顯示建議計數，例如`4 recommendations for SVP/VP`。 您也可以在聊天中輸入&#x200B;_個人化_，直接套用建議。
 
@@ -123,7 +123,7 @@ _分析_&#x200B;工具僅適用於草稿電子郵件。 電子郵件發佈後即
 
 ## 個人化現有電子郵件 {#personalize-existing-email}
 
-從程式樹狀結構中草稿電子郵件的&#x200B;_更多_&#x200B;功能表中選取&#x200B;**[!UICONTROL 個人化電子郵件]**，或繼續進行[電子郵件稽核](#analyze-existing-email)，以個人化您已建置的電子郵件。
+Select **[!UICONTROL 從程式樹狀結構中草稿電子郵件的&#x200B;_更多_功能表個人化電子郵件]**，或繼續進行[電子郵件稽核](#analyze-existing-email)，以個人化您已建立的電子郵件。
 
 1. **檢閱已解析的角色同類群組。**
 
@@ -131,13 +131,13 @@ _分析_&#x200B;工具僅適用於草稿電子郵件。 電子郵件發佈後即
 
    如果您是透過電子郵件稽核到達此步驟，[!DNL Coworker]會直接從稽核深入分析繼續進行。
 
-1. **選取要在電子郵件預覽中個人化的區段**，例如主旨列和特定內容區段，然後確認。
+1. **要在電子郵件預覽中個人化**&#x200B;的Select區段，例如主旨列和特定內容區段，並進行確認。
 
 1. **檢閱產生的變體。**
 
    變體也可能因行業而異，例如醫療保健與金融服務業的CXO。 [!DNL Coworker]會顯示&#x200B;**[!UICONTROL 個人化變體]**&#x200B;格線、每個角色同類群組一張卡片、主旨列、標題、內文和&#x200B;**[!UICONTROL 預覽]**&#x200B;選項。
 
-   選取卡片上的&#x200B;_資訊_&#x200B;圖示，以檢視該變體的insight （它所依據的角色，以及通知該變體的參與insight），並視需要重新產生變體。
+   Select卡片上的&#x200B;_資訊_&#x200B;圖示，以檢視該變體的insight （它所依據的角色，以及通知該變體的參與insight），並視需要重新產生變體。
 
    您可以依角色篩選網格。
 
@@ -151,11 +151,35 @@ _分析_&#x200B;工具僅適用於草稿電子郵件。 電子郵件發佈後即
 
 無論您從哪個流程開始，個人化都會產生儲存在AI資料庫中的單一&#x200B;_AI個人化電子郵件_。 電子郵件包含[由角色輸入的條件式內容](../content/conditional-content.md)區塊。 若要編輯區段，請在[視覺設計空間](../content/email-authoring.md)中開啟該區段，並預覽每個以人物為關鍵字的區塊解析方式，請使用&#x200B;**[!UICONTROL 模擬內容]**。
 
-若要在歷程中使用電子郵件，請新增[傳送電子郵件節點](../marketing/action-nodes.md)並選取&#x200B;**[!UICONTROL 使用AI個人化電子郵件]**。
+系統將AI個人化電子郵件新增到歷程的方式與程式樹狀結構的電子郵件不同。 您從&#x200B;_傳送電子郵件_&#x200B;節點內的AI資料庫中選取它，設定頻道設定，並在您發佈歷程時發佈。
 
-![採取動作 — 傳送電子郵件 — 使用AI個人化電子郵件](../marketing/assets/person-action-node-email-source-personalized.png){width="450"}
+1. 在歷程畫布中，選取或新增&#x200B;[_採取動作_&#x200B;節點](../marketing/action-nodes.md#add-an-action-node)並設定&#x200B;**[!UICONTROL Select動作]**&#x200B;至&#x200B;**[!UICONTROL 傳送電子郵件]**。
 
-然後選擇儲存的電子郵件。 照常將您的設定和業務規則套用至節點。
+1. 在&#x200B;_[!UICONTROL 電子郵件來源]_&#x200B;底下，選取&#x200B;**[!UICONTROL 使用AI個人化電子郵件]**，然後按一下&#x200B;**[!UICONTROL Select電子郵件]**。
+
+   ![採取動作 — 傳送電子郵件 — 使用AI個人化電子郵件](../marketing/assets/person-action-node-email-source-personalized.png){width="450"}
+
+1. 在&#x200B;_[!UICONTROL AI產生的電子郵件]_&#x200B;對話方塊中，選取您要的電子郵件核取方塊，然後按一下&#x200B;**[!UICONTROL Select]**。
+
+   該對話方塊會列出儲存在AI資料庫中的電子郵件。
+
+   ![Select AI產生的電子郵件對話方塊](../marketing/assets/person-action-node-email-select-ai-generated.png){width="450" zoomable="yes"}
+
+1. 在節點屬性中，按一下&#x200B;**[!UICONTROL 編輯電子郵件]**。
+
+   節點現在會顯示電子郵件名稱，而電子郵件會顯示在方案樹狀結構的歷程下方，並顯示紅色圖示，因為此電子郵件尚未發佈。
+
+1. 在&#x200B;**[!UICONTROL 動作]**&#x200B;索引標籤中，選取&#x200B;**[!UICONTROL 電子郵件通道設定]**。
+
+   發佈歷程之前需要此設定。
+
+   ![動作索引標籤，其中包含電子郵件通道設定和程式樹狀結構歷程下未發佈的電子郵件](../marketing/assets/person-action-node-email-ai-channel-configuration.png){width="700" zoomable="yes"}
+
+1. 返回歷程並[發佈](../marketing/person-journeys.md#publish)。
+
+發佈歷程時，AI個人化電子郵件會隨其發佈，而計畫樹狀結構中的歷程下方的圖示會從紅色變更為綠色。 如果圖示未立即變更，請重新整理程式樹狀結構。
+
+![發佈歷程後顯示的綠色電子郵件圖示](../marketing/assets/person-action-node-email-ai-published.png){width="350"}
 
 ## 執行階段行為 {#run-time-behavior}
 
