@@ -18,14 +18,14 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8c2e4b17decc42fe5efe36f5bd50ebceacb5d8a1
+source-git-commit: 2c26dd06e5aad24308b3220ab2e276fbe8773730
 workflow-type: tm+mt
-source-wordcount: '2734'
+source-wordcount: '2830'
 ht-degree: 4%
 ---
 # 建立電子郵件並將其新增至歷程
 
-[!DNL Adobe Marketo Optimizer]為B2B行銷人員帶來現代的企業級電子郵件製作和傳遞體驗，讓您可從方案和歷程建立、發佈和傳送電子郵件。
+[!DNL Adobe Marketo Optimizer]為B2B行銷人員提供現代的企業級電子郵件製作和傳遞體驗，讓您可以從您的程式和歷程建立、發佈和傳送電子郵件。
 
 電子郵件是獨立資產，因此您不需要歷程即可建立電子郵件。 [在程式或其中一個資料夾中建立電子郵件](#create-email-from-programs)，[發佈它](#publish-email) （當它準備就緒時），然後[從該程式的任何歷程傳送它](#add-email-from-journey)。
 
@@ -54,7 +54,7 @@ ht-degree: 4%
 | 重複 | 是 | 是 | 無 |
 | 重新命名 | 是 | 無 | 否。 當您選取復本時，請為其命名。 |
 | 刪除 | 是 | 無 | 否。 請改為刪除&#x200B;_傳送電子郵件_&#x200B;節點。 |
-| 在歷程中選取 | 無 | 是 | 不適用 |
+| 歷程中的Select | 無 | 是 | 不適用 |
 
 ## 先決條件 {#before-you-begin}
 
@@ -144,7 +144,7 @@ ht-degree: 4%
 
    * **[!UICONTROL Parent]** - （必要）儲存電子郵件的程式或資料夾。 它會設定為您開始使用的程式，您可以將其變更為其他程式或程式的其中一個資料夾。
 
-   * **[!UICONTROL 電子郵件型別]** — 選取&#x200B;**[!UICONTROL 行銷]**&#x200B;或&#x200B;**[!UICONTROL 異動]** （請參閱[電子郵件型別](#email-types)）。
+   * **[!UICONTROL 電子郵件型別]** - Select **[!UICONTROL 行銷]**&#x200B;或&#x200B;**[!UICONTROL 異動]** （請參閱[電子郵件型別](#email-types)）。
 
    * **[!UICONTROL 名稱]** - （必要）在程式樹狀結構中輸入識別電子郵件的名稱。
 
@@ -168,9 +168,9 @@ ht-degree: 4%
 
    ![電子郵件屬性標籤](./assets/email-properties-tab.png){width="800" zoomable="yes"}
 
-1. 選取&#x200B;**[!UICONTROL 動作]**&#x200B;標籤，並完成電子郵件的功能設定：
+1. Select **[!UICONTROL 動作]**&#x200B;標籤，並完成電子郵件的功能設定：
 
-   * **[!UICONTROL 電子郵件]** — 選取或建立要使用的&#x200B;**[!UICONTROL 電子郵件通道設定]**。
+   * **[!UICONTROL 電子郵件]** - Select或建立要使用的&#x200B;**[!UICONTROL 電子郵件通道設定]**。
 
      這是一組可重複使用的電子郵件傳送設定，可定義寄件者身分、回覆位址、子網域、IP集區、電子郵件型別（行銷或異動）以及追蹤。 按一下&#x200B;_檢視_&#x200B;圖示以檢閱所選組態的設定。
 
@@ -180,7 +180,7 @@ ht-degree: 4%
 
      如需有關商業規則以及如何定義及啟用通道通訊規則集的詳細資訊，請參閱&#x200B;[_商業規則_](../admin/business-rules.md)。
 
-   * **[!UICONTROL 動作追蹤]** — 選取您要追蹤電子郵件之動作的核取方塊。
+   * **[!UICONTROL 動作追蹤]** - Select會勾選您要追蹤電子郵件之動作的核取方塊。
 
    ![電子郵件頻道 — 動作索引標籤](./assets/email-channel-actions-tab.png){width="600" zoomable="yes"}
 
@@ -196,13 +196,13 @@ ht-degree: 4%
 
    按一下「_個人化_」圖示（「![個人化圖示](../assets/do-not-localize/icon-personalize.svg)」）以在欄位中使用個人化權杖。
 
-1. （選用）選取&#x200B;**[!UICONTROL 最佳化HTML大小]**&#x200B;核取方塊，在發佈程式期間縮小電子郵件HTML的大小。
+1. （選用） Select **[!UICONTROL 最佳化HTML大小]**&#x200B;核取方塊可在發佈程式期間減少電子郵件HTML的大小。
 
    這有助於防止用戶端 (例如 Gmail) 中的電子郵件剪裁。 Gmail 會截斷超過 100 KB 的訊息。 如需詳細資訊，請參閱&#x200B;[_最佳化電子郵件HTML大小_](#optimize-html-size)。
 
 1. 按一下&#x200B;**[!UICONTROL 編輯電子郵件內文]**&#x200B;以存取視覺化設計工具並開始[建立您的內容](../content/email-authoring.md)。
 
-   或者，您可以按一下&#x200B;**[!UICONTROL 代碼編輯器]**，以純HTML編碼您自己的內容。 如果您有現有的HTML可重複使用您的電子郵件設計，您可以將其複製並貼到編輯器中。
+   或者，您可以按一下&#x200B;**[!UICONTROL 代碼編輯器]**，以純HTML編碼您自己的內容。 如果您有現有的HTML可重複使用您的電子郵件設計，您可以將其插入編輯器。
 
 ### 檢查警報 {#alerts}
 
@@ -289,31 +289,40 @@ ht-degree: 4%
 
 若要傳送電子郵件，請將其新增至相同計畫中的歷程。 當您選取電子郵件時，[!DNL Marketo Optimizer]會為該歷程製作一份副本，並自動發佈副本。 電子郵件來自程式樹狀結構，因此[請先建立並發佈電子郵件](#create-email-from-programs)。
 
-您可在多個歷程中使用相同的電子郵件。 每次選取時，系統都會為該歷程建立個別副本，而您可以為每個副本指定唯一名稱。
+您可在多個歷程中使用相同的電子郵件。 每次選取時，系統都會為該歷程建立個別副本，而您可以為每個副本指派唯一的名稱。
 
-### 選取「傳送電子郵件」動作的電子郵件 {#select-email-in-journey}
+### Select傳送電子郵件動作的電子郵件 {#select-email-in-journey}
 
 1. 開啟歷程，然後選取或新增&#x200B;[_採取動作_&#x200B;節點](action-nodes.md#add-an-action-node)。
 
-1. 在&#x200B;_[!UICONTROL 選取動作]_&#x200B;中，選擇&#x200B;**[!UICONTROL 傳送電子郵件]**。
+1. 在&#x200B;_[!UICONTROL Select動作]_&#x200B;中，選擇&#x200B;**[!UICONTROL 傳送電子郵件]**。
 
 1. 在&#x200B;_[!UICONTROL 電子郵件來源]_&#x200B;底下，選擇下列其中一項：
 
    * **[!UICONTROL 從程式樹狀結構挑選電子郵件]** — 選擇此選項可使用歷程程式或其資料夾中已發佈的電子郵件。
 
-   * **[!UICONTROL 使用AI個人化電子郵件]** — 選擇此選項可使用AI產生的電子郵件。 這些電子郵件已最佳化，因此AI輔助收件匣使用者端可在您的選件和行動號召中建立其摘要和答案。
+   * **[!UICONTROL 使用AI個人化電子郵件]** — 選擇此選項可使用AI產生的電子郵件。 電子郵件會將基於角色的變體捆綁為條件式內容，因此每位收件者都會在歷程傳送時自動收到符合其角色的版本。
+
+   兩個電子郵件來源在歷程中的運作方式不同：
+
+   | | 來自計畫樹狀結構的電子郵件 | AI個人化電子郵件 |
+   | --- | --- | --- |
+   | 選擇 | _[!UICONTROL Select電子郵件]_&#x200B;對話方塊，其中列出來自程式及其資料夾的已發佈電子郵件 | _[!UICONTROL Select由AI產生的電子郵件]_&#x200B;對話方塊，其中列出儲存在AI資料庫中的電子郵件 |
+   | 管道設定 | 在選取的電子郵件中定義 | 在您按一下&#x200B;**[!UICONTROL 編輯電子郵件]**&#x200B;後，在&#x200B;**[!UICONTROL 動作]**&#x200B;索引標籤上選取了 |
+   | 發行 | 只要您選取它 | 當您發佈歷程時 |
+   | 正在編輯 | 唯讀 | 在發佈歷程之前，可使用&#x200B;**[!UICONTROL 編輯電子郵件]**&#x200B;進行編輯 |
 
    ![採取動作 — 電子郵件來源](./assets/person-action-node-email-source.png){width="600"}
 
    在您選擇電子郵件之前，節點會顯示空白的電子郵件名稱。
 
-1. 按一下&#x200B;**[!UICONTROL 選取電子郵件]**。
+1. 按一下&#x200B;**[!UICONTROL Select電子郵件]**。
 
-   * **_程式樹狀結構電子郵件:_**&#x200B;在&#x200B;_[!UICONTROL 選取電子郵件]_&#x200B;對話方塊中，尋找並選取電子郵件。
+   * **_程式樹狀結構電子郵件:_**&#x200B;在&#x200B;_[!UICONTROL Select電子郵件]_&#x200B;對話方塊中，尋找並選取電子郵件。
 
-     視需要使用&#x200B;**[!UICONTROL 搜尋電子郵件]**&#x200B;以篩選。 在清單中選取要預覽的電子郵件，並檢查主旨列。
+     視需要使用&#x200B;**[!UICONTROL 搜尋電子郵件]**&#x200B;以篩選。 Select會在清單中放入電子郵件來預覽，並檢查主旨列。
 
-     ![選取電子郵件對話方塊](./assets/email-select-dialog.png){width="600" zoomable="yes"}
+     ![Select電子郵件對話方塊](./assets/email-select-dialog.png){width="600" zoomable="yes"}
 
      >[!NOTE]
      >
@@ -323,13 +332,13 @@ ht-degree: 4%
 
      預設為原始名稱，後面接著`_copy`。 將其重新命名為歷程內容中適當的名稱。
 
-   * **_AI個人化電子郵件:_**&#x200B;在&#x200B;_[!UICONTROL 選取AI產生的電子郵件]_&#x200B;對話方塊中，尋找並選取個人化電子郵件。
+   * **_AI個人化電子郵件:_**&#x200B;在&#x200B;_[!UICONTROL Select的AI產生電子郵件]_&#x200B;對話方塊中，尋找並選取個人化電子郵件。
 
-     從清單中選取個人化電子郵件。 此對話方塊會列出儲存在AI資料庫中的&#x200B;_AI個人化電子郵件_。 如需詳細資訊，請參閱依角色個人化電子郵件內容。
+     Select清單中的個人化電子郵件。 此對話方塊會列出儲存在AI資料庫中的&#x200B;_AI個人化電子郵件_。 若要完成電子郵件的設定，包括其通道設定，請參閱[儲存的輸出並在歷程中使用](../agents/personalize-content.md#saved-output)。
 
-     ![選取AI產生的電子郵件對話方塊](./assets/person-action-node-email-select-ai-generated.png){width="450" zoomable="yes"}
+     ![Select AI產生的電子郵件對話方塊](./assets/person-action-node-email-select-ai-generated.png){width="450" zoomable="yes"}
 
-1. 按一下&#x200B;**[!UICONTROL 選取]**。
+1. 按一下&#x200B;**[!UICONTROL Select]**。
 
 ### 歷程電子郵件副本 {#journey-copy}
 
