@@ -3,9 +3,9 @@ title: Marketo Optimizer Lighthouse計畫
 description: 瞭解Adobe Marketo Optimizer Lighthouse方案的資格、存取權、權益和條款。
 index: false
 hide: true
-source-git-commit: 8ba4f440c4ff84e63763543227ca1842450cc1a7
+source-git-commit: 848af151a9f1069cd314ba16ed920b5c11e91a53
 workflow-type: tm+mt
-source-wordcount: '700'
+source-wordcount: '777'
 ht-degree: 2%
 ---
 # [!DNL Marketo Optimizer] Lighthouse方案
@@ -22,7 +22,7 @@ ht-degree: 2%
 
 在計畫期間，參與者將獲得：
 
-* 在自己的[!DNL Marketo Engage]環境中存取[!DNL Adobe Marketo Optimizer]。
+* 在自己的[!DNL Marketo Engage]環境中存取[!DNL Marketo Optimizer]。
 * 每週與Adobe團隊的辦公時間。
 * 含有指引和更新的程式通訊。
 
@@ -30,12 +30,20 @@ ht-degree: 2%
 
 ### 方案權益 {#program-entitlements}
 
+下列權益僅適用於Lighthouse方案。
+
 | 項目 | 配置 |
 | --- | --- |
-| AI積分 | 500,000 |
+| [!DNL Marketo Optimizer]中[!DNL Coworker]的AI積分 | 500,000 |
 | 資產建立 | 除了電子郵件，每個類別最多可達25個不重複資產（最多50個） |
 | 功能 | 產品包含的所有功能 |
 | 計畫期間 | 90 天 |
+
+>[!IMPORTANT]
+>
+>此方案中的AI積分僅適用於Lighthouse方案期間[!DNL Marketo Optimizer]內的[!DNL Coworker]使用情況。
+>
+>Lighthouse方案參與率不包含或暗示擁有[!DNL CX Enterprise]個AI點數或[!DNL CX Enterprise Coworker]個點數的權益。
 
 資產建立限制適用於下列類別：
 
@@ -118,6 +126,10 @@ Adobe會透過邀請和入門指示，直接聯絡符合資格的客戶。 如�
 **這值錢嗎？**
 
 不需購買即可參與。 在計畫需要付費授權後繼續存取。
+
+**Lighthouse方案是否包含[!DNL CX Enterprise] AI積分？**
+
+否。 程式僅包含[!DNL Marketo Optimizer]中[!DNL Coworker]的AI積分，以用於Lighthouse程式期間。 參與率不包含或暗示擁有[!DNL CX Enterprise]個AI點數或[!DNL CX Enterprise Coworker]個點數的權益。 檢視[方案權益](#program-entitlements)。
 
 **我應向誰洽詢問題？**
 
